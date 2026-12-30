@@ -26,16 +26,9 @@ Smart question generation avoids negative subtraction results (operands are swap
 
 ## Tech
 
-- **Language:** C (ISO C99), single source file `arithmetic_challenge.c` (362 lines, 13 user-defined functions + `main()`)
+- **Language:** C (ISO C99), implemented as a single source file (362 lines, 13 user-defined functions + `main()`); implementation details are documented in the report PDF above
 - **Headers:** `stdio.h`, `stdlib.h`, `string.h`, `time.h`
 - **Concepts demonstrated:** I/O, operators, conditionals, loops, arrays, strings, structures, pointers, user-defined functions, random number generation
-
-## Build & run
-
-```bash
-gcc -Wall -Wextra -std=c99 -pedantic arithmetic_challenge.c -o ac
-./ac
-```
 
 ## Testing
 
